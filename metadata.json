@@ -1,0 +1,7 @@
+{
+  "name": "TimeTools – Smart Time & Runner Utility",
+  "description": "A comprehensive suite of modern time management and runner-specific tools, featuring AI-powered scheduling and recovery insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
